@@ -1,0 +1,30 @@
+[project]
+name = "test-calculator"
+version = "0.1.0"
+description = "appium test windows calculator app"
+authors = [
+    {name = "labibmuhajir",email = "labibmuhajir@yahoo.com"}
+]
+license = {text = "apache 2"}
+requires-python = ">=3.14"
+dependencies = [
+    "appium-python-client (>=5.2.5,<6.0.0)",
+    "pytest (>=9.0.2,<10.0.0)",
+    "allure-pytest (>=2.15.3,<3.0.0)"
+]
+
+[tool.poetry]
+package-mode = false
+
+[tool.pytest.ini_options]
+# Konfigurasi agar Pytest otomatis mencari test di folder tests
+testpaths = ["tests"]
+# Argument otomatis: jalankan laporan allure & bersihkan folder hasil lama
+addopts = "--alluredir=reports/allure-results --clean-alluredir"
+# Prefix nama file yang akan dianggap sebagai file test
+python_files = "test_*.py"
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"

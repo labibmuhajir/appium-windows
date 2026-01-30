@@ -1,0 +1,43 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+
+# ===== Virtual Environments =====
+.venv/
+venv/
+ENV/
+env/
+
+# ===== Poetry =====
+poetry.lock
+
+# ===== Pytest =====
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ===== Allure =====
+reports/allure-results/
+reports/allure-report/
+
+# ===== Logs =====
+*.log
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+
+# ===== IDE =====
+.vscode/
+.idea/
+
+# ===== Appium =====
+appium.log
+
+# ===== Windows =====
+desktop.ini
